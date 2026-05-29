@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "markdown-renderer"
+version = "0.1.0"
+description = "Extensible markdown processing SDK with custom block support"
+requires-python = ">=3.8"
+dependencies = ["pyyaml"]
+
+[project.scripts]
+mr-launcher = "markdown_renderer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["sdk"]
+
+[tool.setuptools.package-dir]
+"" = "sdk"

@@ -1,0 +1,3 @@
+[console_scripts]
+mr-launcher = markdown_renderer.cli:main
+
